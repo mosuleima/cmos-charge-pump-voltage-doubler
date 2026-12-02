@@ -2,6 +2,8 @@
 
 A charge-pump voltage doubler (1.2 V in, 2.4 V target out) designed in a 180nm CMOS process with Cadence Virtuoso. I took it from transistor-level schematic through full-custom layout, DRC/LVS, parasitic extraction and post-layout simulation.
 
+**Results at a glance:** LVS clean with 0 DRC violations. Post-layout: 2.07 V out from 1.2 V at 73% efficiency, 10.5 mV ripple. I led the schematic design and simulations.
+
 Technion VLSI Lab project (Project B), Jan to Jun 2025. Two-person team: me and my teammate Salah.
 The design ended at post-layout simulation. It was not fabricated.
 
